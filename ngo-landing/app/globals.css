@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+
+.font-poppins {
+  font-family: 'Poppins', sans-serif;
+}
+
+.border-primary {
+  border: '1px solid #F998BB'
+}
+
+.fade-left,
+.fade-right {
+  mask-repeat: no-repeat;
+  -webkit-mask-repeat: no-repeat;
+  mask-size: cover;
+  -webkit-mask-size: cover;
+  mask-position: center;
+  -webkit-mask-position: center;
+}
+
+.image {
+  position: absolute;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: 0.3s ease;
+}
+
+/* ROW 1 */
+.image-1 {
+  width: 150px;
+  height: 110px;
+  top: 20px;
+  left: 20px;
+}
+
+.image-2 {
+  width: 310px;
+  height: 110px;
+  top: 20px;
+  left: 190px;
+}
+
+/* ROW 2 */
+.image-3 {
+  width: 150px;
+  height: 110px;
+  top: 150px;
+  left: 20px;
+}
+
+.image-4 {
+  width: 310px;
+  height: 110px;
+  top: 150px;
+  left: 190px;
+}
+
+/* ROW 3 */
+.image-5 {
+  width: 230px;
+  height: 150px;
+  top: 280px;
+  left: 20px;
+}
+
+.image-6 {
+  width: 230px;
+  height: 150px;
+  top: 280px;
+  left: 270px;
+}
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+.font-sarina {
+  font-family: 'Sarina', cursive;
+}
+
+.font-poppins {
+  font-family: 'Poppins';
+}
+
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
